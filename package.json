@@ -1,0 +1,14 @@
+{
+  "name": "platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run start --workspace=packages/api",
+    "dev:client": "npm run dev --workspace=packages/client",
+    "build": "npm run build --workspace=packages/api && npm run build --workspace=packages/client",
+    "install:all": "npm install"
+  }
+}
