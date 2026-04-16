@@ -22,7 +22,6 @@ export default function createPostSlice(set, get) {
         );
       } catch (error) {
         toast.error(`Failed to fetch post: ${error.message}`);
-        get().errorSlice.newError(error.message);
       }
     },
 
@@ -39,7 +38,6 @@ export default function createPostSlice(set, get) {
         );
       } catch (error) {
         toast.error(`Failed to fetch post: ${error.message}`);
-        get().errorSlice.newError(error.message);
       }
     },
 
@@ -57,7 +55,6 @@ export default function createPostSlice(set, get) {
         );
       } catch (error) {
         toast.error(`Failed to fetch post: ${error.message}`);
-        get().errorSlice.newError(error.message);
       }
     },
 
@@ -101,7 +98,6 @@ export default function createPostSlice(set, get) {
         );
       } catch (error) {
         toast.error(`Failed to fetch post: ${error.message}`);
-        get().errorSlice.newError(error.message);
       }
     },
   };
